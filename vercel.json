@@ -1,0 +1,10 @@
+{
+    "version": 2,
+    "name": "ismaeel-usman-game",
+    "builds": [
+        {
+            "src": "**",
+            "use": "@vercel/static"
+        }
+    ]
+}

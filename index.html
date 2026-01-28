@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Main Father and Son Game</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/styles.css" />
+</head>
+
+<body>
+  <header>
+    <img src="assets/images/Logo.png" class="logo">
+    <button id="shareButton">Share Game</button>
+    <button id="startButton">Start Game</button>
+
+  </header>
+  <section class="home">
+    <img src="assets/images/mount2.png" class="mount2">
+    <img src="assets/images/mount1.png" class="mount1">
+    <img src="assets/images/bush2.png" class="bush2">
+    <h1 class="title"> Father and Son Game</h1>
+    <img src="assets/images/bush1.png" class="bush1">
+    <img src="assets/images/leaf2.png" class="leaf2">
+    <img src="assets/images/leaf1.png" class="leaf1">
+  </section>
+
+  <div class="choose-container" style="display: none;">
+    <h1>Draw your characters!</h1>
+    <h3>Leave it empty to play with the real fireboy and waterboy :)</h3>
+
+
+    <div id="canvasContainer1" class="canvas-container">
+      <p id="player1-Text">Draw Ismaeel (FireBoy)</p>
+      <div class="button-wrapper">
+        <button id="clearButton1">Clear</button>
+        <div id="canvasWrapper1"></div>
+        <button id="nextButton1">Next</button>
+      </div>
+    </div>
+
+
+    <div id="canvasContainer2" class="canvas-container">
+      <p id="player2-Text">Draw Usman (WaterBoy)</p>
+      <div class="button-wrapper">
+        <button id="clearButton2">Clear</button>
+        <div id="canvasWrapper2"></div>
+        <button id="nextButton2">Next</button>
+      </div>
+    </div>
+
+
+  </div>
+
+  <div id="canvasContainer" class="canvas-container" style="margin: 0; display: none;">
+
+    <div class="button-wrapper-2">
+      <button id="defaultBtn">Use Default</button><img src="./assets/images/tick.png" class="tick"
+        style="visibility: hidden;">
+    </div>
+  </div>
+
+
+
+  <div class="game-container-wrapper">
+    <div id="gameBox">
+      <div id="uiOverlay">
+        <h1>ISMAEEL & USMAN</h1>
+        <p>Quest together</p>
+        <p style="font-size: 0.9rem; color: var(--accent); margin-top: 10px; line-height: 1.4;">Made by Amna Khurram, CS
+          student.<br>A gift to Ismaeel and Usman.</p>
+        <div class="controls-hint" style="margin-top: 15px;">
+          ISMAEEL: ARROWS | USMAN: WASD<br>
+          Both must reach their colored exits to win!
+        </div>
+      </div>
+      <div id="gameContainer"></div>
+    </div>
+  </div>
+  <div id="touch-controls-wrapper">
+    <div id="touch-controls-player1">
+      <button id="left1" class="touch-button">⬅️</button>
+      <button id="right1" class="touch-button">➡️</button>
+      <button id="up1" class="touch-button">⬆️</button>
+    </div>
+
+    <div id="touch-controls-player2">
+      <button id="left2" class="touch-button">⬅️</button>
+      <button id="right2" class="touch-button">➡️</button>
+      <button id="up2" class="touch-button">⬆️</button>
+    </div>
+  </div>
+
+  <div class="page-footer"></div>
+  <script src="scripts/main.js"></script>
+  <script src="./scripts/phaser.min.js"></script>
+  <script type="module" src="scripts/game.js"></script>
+</body>
+
+</html>
